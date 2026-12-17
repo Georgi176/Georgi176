@@ -1,8 +1,8 @@
 # Georgiy Manukyan
 
-**Systems & Backend Engineer** — `C11` | `POSIX / Linux` | `Python` | `Docker`
+**Systems & Backend Engineer** — `C11` | `Computer Architecture` | `POSIX / Linux` | `Python` | `Docker`
 
-Building low-level network services, in-memory storage engines, Linux system diagnostics, and transactional backend automation. Focused on deterministic performance, memory safety, and zero-dependency core architectures.
+Building novel fault-tolerant computer architectures, low-level network services, and embedded humanitarian systems. Focused on deterministic performance, hardware-enforced memory safety, and zero-dependency C11 engineering.
 
 ![C11](https://img.shields.io/badge/C11-0D1117?style=flat-square&logo=c&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux%20%2F%20POSIX-0D1117?style=flat-square&logo=linux&logoColor=white)
@@ -14,9 +14,21 @@ Building low-level network services, in-memory storage engines, Linux system dia
 
 ---
 
-## Systems & Networking (C11 / Linux)
+## Architecture Research & Humanitarian Systems (C11)
 
-Zero-dependency C11 repositories compiled under `-std=c11 -Wall -Wextra -Wpedantic -Werror` and continuously verified with unit tests, `cppcheck`, `Valgrind` (0 memory leaks), and GitHub Actions CI.
+Original systems-engineering architectures designed for real-world resilience, compiled under `-std=c11 -Wall -Wextra -Wpedantic -Werror` and continuously verified with unit tests, `cppcheck`, `Valgrind` (0 leaks), and GitHub Actions CI.
+
+| Repository | Problem & Architectural Innovation | Key Internals | Build |
+| :--- | :--- | :--- | :---: |
+| **[aegis-cpu-c](https://github.com/Georgi176/aegis-cpu-c)** | Eliminating memory-safety exploits in silicon via a Dual-Stack Capability-Tagged Microarchitecture | Gate-level Half/Full Adder ALU, `RFLAGS`, hardware-isolated Shadow Return Stack (anti-ROP), epoch-tagged capability bounds & UAF traps | [![CI](https://github.com/Georgi176/aegis-cpu-c/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/aegis-cpu-c/actions/workflows/ci.yml) |
+| **[ecc-ram-c](https://github.com/Georgi176/ecc-ram-c)** | Preventing silent data corruption in aerospace/medical RAM via Predictive Bit-Flip Quarantine (`ASQ-ECC`) | Exhaustive `(13,8)` SEC-DED Extended Hamming codec, per-frame fault heat tracking, autonomous live page migration to hot-spare frames | [![CI](https://github.com/Georgi176/ecc-ram-c/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/ecc-ram-c/actions/workflows/ci.yml) |
+| **[mesh-sos-c](https://github.com/Georgi176/mesh-sos-c)** | Zero-infrastructure disaster rescue comms via Battery- & Hop-Aware Triage Routing (`BHTR`) | 14-byte CRC-16-CCITT binary framing, ring-buffer deduplication, survival-reserve battery mode prioritizing `SOS_CRITICAL` beacons | [![CI](https://github.com/Georgi176/mesh-sos-c/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/mesh-sos-c/actions/workflows/ci.yml) |
+| **[watergrid-edge-c](https://github.com/Georgi176/watergrid-edge-c)** | Reducing municipal drinking-water loss via FPU-Free Hydraulic Wavefront Triangulation (`EDHWA`) | Pure integer sliding baseline, Negative Pressure Wave (`NPW`) leak localization, automated burst valve isolation | [![CI](https://github.com/Georgi176/watergrid-edge-c/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/watergrid-edge-c/actions/workflows/ci.yml) |
+| **[microgrid-sched-c](https://github.com/Georgi176/microgrid-sched-c)** | Preventing clinic/village blackouts via OS-Inspired Priority Energy Scheduling (`DAPEPS`) | Strict criticality tiers (`TIER_0_LIFE_SUPPORT` hard battery reserve), Earliest Deadline First (`EDF`) load arbitration, zero heap footprint | [![CI](https://github.com/Georgi176/microgrid-sched-c/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/microgrid-sched-c/actions/workflows/ci.yml) |
+
+---
+
+## Core Systems & Networking (C11 / Linux)
 
 | Repository | Architecture & Scope | Key Internals | Build |
 | :--- | :--- | :--- | :---: |
@@ -28,8 +40,6 @@ Zero-dependency C11 repositories compiled under `-std=c11 -Wall -Wextra -Wpedant
 ---
 
 ## Backend & Automation (Python / SQLite / Docker)
-
-Modular Python 3.12+ services with transactional SQLite storage, automated unit test suites, CLI demo modes, and containerized deployment.
 
 | Repository | System Purpose | Technical Highlights | Build |
 | :--- | :--- | :--- | :---: |
@@ -46,6 +56,6 @@ Modular Python 3.12+ services with transactional SQLite storage, automated unit 
 | :--- | :--- |
 | **Languages** | `C11`, `C++`, `x86-64 / IA-32 Assembly`, `Python 3.12+`, `Bash`, `SQL` |
 | **Computer Architecture** | Instruction Cycle (Fetch-Decode-Execute-Mem-WB), IA-32/x86-64 Registers (`RIP`, `RFLAGS`, `ZF/CF/SF/OF/AF/PF`), Stack, Memory Hierarchy (`L1-L3`, RAM, Virtual Memory `PTBR`/`STBR`) |
-| **Digital Logic** | Binary & Two's Complement Arithmetic, Boolean Algebra, Half/Full Adders, 8-bit Ripple-Carry Adder/Subtractor |
+| **Digital Logic** | Binary & Two's Complement Arithmetic, Boolean Algebra, Half/Full Adders, 8-bit/32-bit Ripple-Carry Adder/Subtractor, SEC-DED Hamming ECC |
 | **Systems & Networking** | `POSIX Sockets`, `poll()`, `HTTP/1.1`, `TCP/IP`, `Linux /proc`, `dmesg`, `lsblk`, `SQLite` |
 | **Verification & Tooling** | `GCC`, `Clang`, `CMake`, `CTest`, `Make`, `Valgrind`, `cppcheck`, `GDB`, `tmux`, `Docker`, `GitHub Actions` |
