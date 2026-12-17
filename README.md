@@ -18,8 +18,10 @@
 
 ## ⚙️ Системное программирование и алгоритмы (C11 / Linux)
 
-Фундаментальная инженерная база — работа с памятью, процессами ОС, Linux и сборкой с проверкой `Valgrind` / `cppcheck`:
+Фундаментальная инженерная база — сетевые серверы, хранение данных в памяти, POSIX-сокеты, работа с памятью без утечек (`Valgrind` / `cppcheck`, `CMake + CTest`):
 
+- **[⚡ memkv-c](https://github.com/Georgi176/memkv-c)** — высокопроизводительное in-memory Key-Value хранилище и TCP-сервер (`poll()`) на C11 (хеш-таблица FNV-1a с динамическим рехешированием, TTL, журнал AOF).
+- **[🌐 picohttpd-c](https://github.com/Georgi176/picohttpd-c)** — HTTP/1.1 сервер без внешних зависимостей на C11 (`poll()`, парсер запросов, защита от path-traversal, статические файлы и живой JSON API `/api/sys`).
 - **[🖥 sysprobe-c](https://github.com/Georgi176/sysprobe-c)** — консольный инспектор Linux на C11 (`CPU`, `RAM`, процессы из `/proc`, `inode` и права доступа UNIX).
 - **[🧮 c-algolab](https://github.com/Georgi176/c-algolab)** — библиотека и CLI на C11: побитовый анализ, порядок байтов CPU, динамический массив в куче и бинарный поиск (`CMake + CTest`).
 - **[🔢 c-console-calculator](https://github.com/Georgi176/c-console-calculator)** — консольный калькулятор на C.
