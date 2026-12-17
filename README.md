@@ -40,11 +40,12 @@ Modular Python 3.12+ services with transactional SQLite storage, automated unit 
 
 ---
 
-## Technical Stack & Standards
+## Technical Stack & Core Foundations
 
-| Domain | Technologies & Practices |
+| Domain | Technologies & Concepts |
 | :--- | :--- |
-| **Languages** | `C11`, `C++`, `Python 3.12+`, `Bash`, `SQL` |
-| **Systems & Networking** | `POSIX Sockets`, `poll()`, `HTTP/1.1`, `TCP/IP`, `Linux /proc`, `SQLite` |
-| **Verification & Tooling** | `GCC`, `Clang`, `CMake`, `CTest`, `Make`, `Valgrind`, `cppcheck`, `GDB` |
-| **Infrastructure & CI** | `Linux`, `Docker`, `Docker Compose`, `Git`, `GitHub Actions` |
+| **Languages** | `C11`, `C++`, `x86-64 / IA-32 Assembly`, `Python 3.12+`, `Bash`, `SQL` |
+| **Computer Architecture** | Instruction Cycle (Fetch-Decode-Execute-Mem-WB), IA-32/x86-64 Registers (`RIP`, `RFLAGS`, `ZF/CF/SF/OF/AF/PF`), Stack, Memory Hierarchy (`L1-L3`, RAM, Virtual Memory `PTBR`/`STBR`) |
+| **Digital Logic** | Binary & Two's Complement Arithmetic, Boolean Algebra, Half/Full Adders, 8-bit Ripple-Carry Adder/Subtractor |
+| **Systems & Networking** | `POSIX Sockets`, `poll()`, `HTTP/1.1`, `TCP/IP`, `Linux /proc`, `dmesg`, `lsblk`, `SQLite` |
+| **Verification & Tooling** | `GCC`, `Clang`, `CMake`, `CTest`, `Make`, `Valgrind`, `cppcheck`, `GDB`, `tmux`, `Docker`, `GitHub Actions` |
