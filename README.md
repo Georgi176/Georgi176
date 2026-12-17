@@ -1,35 +1,50 @@
-# Привет! Я Георгий 👋
+# Georgiy Manukyan
 
-**Разработка Telegram-ботов под ключ • Backend & Автоматизация бизнеса (Python) • Linux & Системное программирование (C/C++)**
+**Systems & Backend Engineer** — `C11` | `POSIX / Linux` | `Python` | `Docker`
 
-Помогаю бизнесу запускать надёжных Telegram-ботов для продаж, онлайн-записи, платных подписок и внутренней автоматизации — с чистой архитектурой, автотестами, защитой платежей и быстрым деплоем в Docker.
+Building low-level network services, in-memory storage engines, Linux system diagnostics, and transactional backend automation. Focused on deterministic performance, memory safety, and zero-dependency core architectures.
 
----
-
-## 🤖 Коммерческие решения для Telegram
-
-| Проект | Ниша / Задача для бизнеса | Ключевые технологии и фичи | CI Статус |
-|---|---|---|---|
-| **[🛍 tg-shop-bot](https://github.com/Georgi176/tg-shop-bot)** | Интернет-магазин и продажа цифровых товаров | Каталог, корзина, промокоды (`%` и фикс.), транзакционный учёт остатков в SQLite, `/stats`, Docker | ![CI](https://github.com/Georgi176/tg-shop-bot/actions/workflows/ci.yml/badge.svg) |
-| **[💈 tg-booking-crm](https://github.com/Georgi176/tg-booking-crm)** | Онлайн-запись и мини-CRM (салоны, барбершопы, клиники, услуги) | Умный расчёт свободных слотов без накладок, учёт перерывов и длительности услуг, отмена в 1 клик, расписание на день | ![CI](https://github.com/Georgi176/tg-booking-crm/actions/workflows/ci.yml/badge.svg) |
-| **[🔐 tg-paywall-bot](https://github.com/Georgi176/tg-paywall-bot)** | Платный доступ в закрытые каналы и VIP-клубы | Биллинг тарифов, `HMAC-SHA256` проверка платёжных вебхуков, идемпотентность, реферальные бонусы, автопродление | ![CI](https://github.com/Georgi176/tg-paywall-bot/actions/workflows/ci.yml/badge.svg) |
+![C11](https://img.shields.io/badge/C11-0D1117?style=flat-square&logo=c&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux%20%2F%20POSIX-0D1117?style=flat-square&logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python%203.12+-0D1117?style=flat-square&logo=python&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake%20%2F%20CTest-0D1117?style=flat-square&logo=cmake&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0D1117?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
-## ⚙️ Системное программирование и алгоритмы (C11 / Linux)
+## Systems & Networking (C11 / Linux)
 
-Фундаментальная инженерная база — сетевые серверы, хранение данных в памяти, POSIX-сокеты, работа с памятью без утечек (`Valgrind` / `cppcheck`, `CMake + CTest`):
+Zero-dependency C11 repositories compiled under `-std=c11 -Wall -Wextra -Wpedantic -Werror` and continuously verified with unit tests, `cppcheck`, `Valgrind` (0 memory leaks), and GitHub Actions CI.
 
-- **[⚡ memkv-c](https://github.com/Georgi176/memkv-c)** — высокопроизводительное in-memory Key-Value хранилище и TCP-сервер (`poll()`) на C11 (хеш-таблица FNV-1a с динамическим рехешированием, TTL, журнал AOF).
-- **[🌐 picohttpd-c](https://github.com/Georgi176/picohttpd-c)** — HTTP/1.1 сервер без внешних зависимостей на C11 (`poll()`, парсер запросов, защита от path-traversal, статические файлы и живой JSON API `/api/sys`).
-- **[🖥 sysprobe-c](https://github.com/Georgi176/sysprobe-c)** — консольный инспектор Linux на C11 (`CPU`, `RAM`, процессы из `/proc`, `inode` и права доступа UNIX).
-- **[🧮 c-algolab](https://github.com/Georgi176/c-algolab)** — библиотека и CLI на C11: побитовый анализ, порядок байтов CPU, динамический массив в куче и бинарный поиск (`CMake + CTest`).
-- **[🔢 c-console-calculator](https://github.com/Georgi176/c-console-calculator)** — консольный калькулятор на C.
+| Repository | Architecture & Scope | Key Internals | Build |
+| :--- | :--- | :--- | :---: |
+| **[memkv-c](https://github.com/Georgi176/memkv-c)** | In-memory Key-Value store and concurrent TCP server | FNV-1a hash table with dynamic rehashing, key TTL expiration, append-only file (AOF) persistence, `poll()` event loop | [![CI](https://github.com/Georgi176/memkv-c/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/memkv-c/actions/workflows/ci.yml) |
+| **[picohttpd-c](https://github.com/Georgi176/picohttpd-c)** | Lightweight HTTP/1.1 server and live Linux telemetry API | Non-blocking `poll()` multiplexing, strict request parser, path-traversal protection, static asset serving, JSON `/health` and `/api/sys` endpoints | [![CI](https://github.com/Georgi176/picohttpd-c/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/picohttpd-c/actions/workflows/ci.yml) |
+| **[sysprobe-c](https://github.com/Georgi176/sysprobe-c)** | Linux system, process, and filesystem metadata inspector | Direct `/proc` parsing for CPU/memory/PCB state, POSIX `stat()` inode and permission inspection (`cpu`, `mem`, `ps`, `stat`) | [![CI](https://github.com/Georgi176/sysprobe-c/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/sysprobe-c/actions/workflows/ci.yml) |
+| **[c-algolab](https://github.com/Georgi176/c-algolab)** | Core data structures, bitwise utilities, and algorithms library | Heap-allocated dynamic vector (`IntVec`), binary search, CPU endianness detection, bounded string primitives, `CMake + CTest` | [![CI](https://github.com/Georgi176/c-algolab/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/c-algolab/actions/workflows/ci.yml) |
 
 ---
 
-## 🛠 Технологический стек
+## Backend & Automation (Python / SQLite / Docker)
 
-- **Языки**: `Python 3.12+`, `C11`, `Bash`, `SQL`
-- **Telegram & Backend**: Telegram Bot API, Inline-интерфейсы, платёжные Webhook-серверы (`HMAC-SHA256`), `SQLite`
-- **Инфраструктура и качество**: `Linux`, `Docker`, `Docker Compose`, `GitHub Actions CI/CD`, `CMake`, `Makefile`, `Valgrind`, `cppcheck`
+Modular Python 3.12+ services with transactional SQLite storage, automated unit test suites, CLI demo modes, and containerized deployment.
+
+| Repository | System Purpose | Technical Highlights | Build |
+| :--- | :--- | :--- | :---: |
+| **[tg-paywall-bot](https://github.com/Georgi176/tg-paywall-bot)** | Subscription billing and private channel access control | `HMAC-SHA256` webhook verification, idempotent payment processing, subscription stacking, referral accounting, Docker | [![CI](https://github.com/Georgi176/tg-paywall-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/tg-paywall-bot/actions/workflows/ci.yml) |
+| **[tg-booking-crm](https://github.com/Georgi176/tg-booking-crm)** | Appointment scheduling engine and mini-CRM | Conflict-free time-slot calculation, service duration and break handling, daily schedule management, Docker | [![CI](https://github.com/Georgi176/tg-booking-crm/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/tg-booking-crm/actions/workflows/ci.yml) |
+| **[tg-shop-bot](https://github.com/Georgi176/tg-shop-bot)** | Transactional e-commerce storefront and order backend | Atomic SQLite stock reservations, cart state management, percentage/fixed promo codes, admin analytics, Docker | [![CI](https://github.com/Georgi176/tg-shop-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/tg-shop-bot/actions/workflows/ci.yml) |
+| **[pharmacy-stock-alert](https://github.com/Georgi176/pharmacy-stock-alert)** | End-of-day inventory monitoring and alert pipeline | Threshold-based low-stock and out-of-stock classification, deterministic reporting, automated tests | [![CI](https://github.com/Georgi176/pharmacy-stock-alert/actions/workflows/ci.yml/badge.svg)](https://github.com/Georgi176/pharmacy-stock-alert/actions/workflows/ci.yml) |
+
+---
+
+## Technical Stack & Standards
+
+| Domain | Technologies & Practices |
+| :--- | :--- |
+| **Languages** | `C11`, `C++`, `Python 3.12+`, `Bash`, `SQL` |
+| **Systems & Networking** | `POSIX Sockets`, `poll()`, `HTTP/1.1`, `TCP/IP`, `Linux /proc`, `SQLite` |
+| **Verification & Tooling** | `GCC`, `Clang`, `CMake`, `CTest`, `Make`, `Valgrind`, `cppcheck`, `GDB` |
+| **Infrastructure & CI** | `Linux`, `Docker`, `Docker Compose`, `Git`, `GitHub Actions` |
